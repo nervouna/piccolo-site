@@ -41,6 +41,11 @@
   "f3_text": "Maintenez un raccourci et une surbrillance montre la destination. Relâchez pour y déplacer la fenêtre, ou appuyez sur Échap et rien ne change.",
   "f3_label": "En maintenant Contrôle-Option-H, la moitié gauche s’affiche en surbrillance ; Échap annule et la fenêtre reste en place. En maintenant Contrôle-Option-L, la moitié droite s’affiche, et au relâchement la fenêtre s’y déplace.",
 
+  "recall_title": "Retrouvez votre disposition",
+  "recall_text": "Enregistrez une disposition avec une fenêtre à gauche et deux à droite, l’une au-dessus de l’autre. Rappelez-la pour remettre chaque fenêtre à sa place.",
+  "linked_title": "Ajustez les fenêtres placées à la main",
+  "linked_text": "Placez deux fenêtres côte à côte. Déplacez le séparateur vers la droite pour élargir la fenêtre de gauche et rétrécir celle de droite.",
+
   "layouts_title": "Toutes les dispositions attendues",
   "lay_halves": "Moitiés",
   "lay_halves_text": "Appuyez encore pour 2/3, puis 1/3",
