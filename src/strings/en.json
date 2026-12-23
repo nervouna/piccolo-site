@@ -41,6 +41,11 @@
   "f3_text": "Hold a shortcut and a highlight shows the destination. Let go to move the window there, or press Esc and nothing changes.",
   "f3_label": "Holding Control-Option-H highlights the left half; Escape cancels and the window stays. Holding Control-Option-L highlights the right half, and on release the window moves there.",
 
+  "recall_title": "Recall a saved layout",
+  "recall_text": "Save your window layout. When you come back, recall it to put one window on the left and two stacked on the right.",
+  "linked_title": "Resize windows you tiled by hand",
+  "linked_text": "Place two windows side by side. Move the divider to the right and the left window grows while the right one shrinks.",
+
   "layouts_title": "Every layout you’d expect",
   "lay_halves": "Halves",
   "lay_halves_text": "Press again for 2/3, then 1/3",

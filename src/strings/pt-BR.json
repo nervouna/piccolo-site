@@ -41,6 +41,11 @@
   "f3_text": "Segure um atalho e um destaque mostra o destino. Solte para mover a janela até lá, ou pressione Esc e nada muda.",
   "f3_label": "Segurando Control-Option-H, a metade esquerda fica em destaque; Esc cancela e a janela fica onde está. Segurando Control-Option-L, a metade direita fica em destaque e, ao soltar, a janela vai para lá.",
 
+  "recall_title": "Recupere um layout salvo",
+  "recall_text": "Salve um layout com uma janela à esquerda e duas à direita, uma acima da outra. Ao recuperar o layout, cada janela volta ao seu lugar.",
+  "linked_title": "Ajuste as janelas organizadas à mão",
+  "linked_text": "Coloque duas janelas lado a lado. Ao mover o divisor para a direita, a janela da esquerda se alarga e a da direita fica mais estreita.",
+
   "layouts_title": "Todos os layouts que você espera",
   "lay_halves": "Metades",
   "lay_halves_text": "Pressione de novo para 2/3, depois 1/3",

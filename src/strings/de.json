@@ -41,6 +41,11 @@
   "f3_text": "Halte einen Tastaturkurzbefehl gedrückt, und eine Hervorhebung zeigt das Ziel. Lass los, um das Fenster dorthin zu bewegen, oder drücke Esc, und nichts ändert sich.",
   "f3_label": "Hält man Control-Option-H, wird die linke Hälfte hervorgehoben; Esc bricht ab, und das Fenster bleibt. Hält man Control-Option-L, wird die rechte Hälfte hervorgehoben, und beim Loslassen wandert das Fenster dorthin.",
 
+  "recall_title": "Layout abrufen",
+  "recall_text": "Speichere ein Layout mit einem Fenster links und zwei übereinander rechts. Wenn du es wieder aufrufst, kehren alle drei an ihren Platz zurück.",
+  "linked_title": "Mehr Platz links",
+  "linked_text": "Setze zwei Fenster nebeneinander. Verschiebst du die Trennlinie nach rechts, wird das linke Fenster breiter und das rechte schmaler.",
+
   "layouts_title": "Alle Layouts, die du erwartest",
   "lay_halves": "Hälften",
   "lay_halves_text": "Nochmal drücken für 2/3, dann 1/3",

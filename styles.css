@@ -1038,6 +1038,52 @@ kbd {
   67%, 100% { background: var(--surface); color: var(--text); transform: none; }
 }
 
+.recall,
+.linked {
+  --demo-time: 6s;
+}
+
+.recall-a { left: 2%; width: 55%; }
+.recall-b,
+.recall-c { left: 59%; width: 39%; height: 45.2%; }
+.recall-c { top: 51.6%; }
+
+.linked-a { left: 2%; width: 57%; }
+.linked-b { right: 2%; width: 37%; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .recall-a { animation-name: recall-a; }
+  .recall-b { animation-name: recall-b; }
+  .recall-c { animation-name: recall-c; }
+  .linked-a { animation-name: linked-a; }
+  .linked-b { animation-name: linked-b; }
+}
+
+@keyframes recall-a {
+  0%, 25%, 100% { left: 9%; top: 14%; width: 48%; height: 62%; }
+  34%, 86% { left: 2%; top: 3.2%; width: 55%; height: 93.6%; }
+}
+
+@keyframes recall-b {
+  0%, 25%, 100% { left: 44%; top: 9%; width: 49%; height: 58%; }
+  34%, 86% { left: 59%; top: 3.2%; width: 39%; height: 45.2%; }
+}
+
+@keyframes recall-c {
+  0%, 25%, 100% { left: 29%; top: 36%; width: 52%; height: 56%; }
+  34%, 86% { left: 59%; top: 51.6%; width: 39%; height: 45.2%; }
+}
+
+@keyframes linked-a {
+  0%, 25%, 100% { width: 47%; }
+  40%, 80% { width: 57%; }
+}
+
+@keyframes linked-b {
+  0%, 25%, 100% { width: 47%; }
+  40%, 80% { width: 37%; }
+}
+
 /* Layout tiles */
 
 .layouts {

@@ -41,6 +41,11 @@
   "f3_text": "Mantén pulsado un atajo y un resaltado muestra el destino. Suelta para mover la ventana allí, o pulsa Esc y no cambia nada.",
   "f3_label": "Al mantener Control-Opción-H se resalta la mitad izquierda; Esc cancela y la ventana se queda. Al mantener Control-Opción-L se resalta la mitad derecha y, al soltar, la ventana se mueve allí.",
 
+  "recall_title": "Recupera una disposición guardada",
+  "recall_text": "Guarda una disposición con una ventana a la izquierda y dos a la derecha, una sobre otra. Al recuperarla, cada ventana vuelve a su sitio.",
+  "linked_title": "Ajusta las ventanas colocadas a mano",
+  "linked_text": "Pon dos ventanas una al lado de la otra. Al mover el divisor hacia la derecha, la ventana izquierda se ensancha y la derecha se estrecha.",
+
   "layouts_title": "Todas las disposiciones que esperas",
   "lay_halves": "Mitades",
   "lay_halves_text": "Pulsa otra vez para 2/3, luego 1/3",

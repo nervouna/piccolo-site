@@ -6,6 +6,14 @@
     <description>Updates for Piccolo, a keyboard window manager for macOS.</description>
     <language>en</language>
     <item>
+        <title>Piccolo 1.1.0</title>
+        <pubDate>Wed, 23 Dec 2026 13:24:47 +0000</pubDate>
+        <sparkle:version>3</sparkle:version>
+        <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <enclosure url="https://piccolo.damao.io/downloads/Piccolo-1.1.0.zip" length="4050605" type="application/octet-stream" sparkle:edSignature="N0dbcMI4c3o0SeF79QoKoBBpN8j9XWL7x6ZdRxUt2gVg0N64xhplb1TwttmHZ2Fz5I+fVuyrV6aMOnDY6Kt9Cw=="/>
+    </item>
+    <item>
         <title>Piccolo 1.0.0</title>
         <pubDate>Thu, 05 Nov 2026 14:16:06 +0000</pubDate>
         <sparkle:version>2</sparkle:version>
