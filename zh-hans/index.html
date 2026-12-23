@@ -11,6 +11,7 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://piccolo.damao.io/zh-hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://piccolo.damao.io/zh-hant/">
   <link rel="alternate" hreflang="ja" href="https://piccolo.damao.io/ja/">
+  <link rel="alternate" hreflang="ko" href="https://piccolo.damao.io/ko/">
   <link rel="alternate" hreflang="fr" href="https://piccolo.damao.io/fr/">
   <link rel="alternate" hreflang="es" href="https://piccolo.damao.io/es/">
   <link rel="alternate" hreflang="pt-BR" href="https://piccolo.damao.io/pt-br/">
@@ -38,7 +39,7 @@
         <h1><span>macOS早该<span class="nobr">自带的</span></span><span>窗<span class="nobr">口管理</span></span></h1>
         <p class="lead"><span>Piccolo一键铺开你的常<span class="nobr">用窗口</span></span><span>让桌面始终井井有条，全程只<span class="nobr">用键盘</span></span></p>
         <div class="actions">
-          <a class="button primary" href="../downloads/Piccolo-1.0.0.zip">下载试用版</a>
+          <a class="button primary" href="../downloads/Piccolo-1.1.0.zip">下载试用版</a>
         </div>
         <p class="hero-fine">免费试用14天，无需<span class="nobr">信用卡</span><br>
           <a href="#pricing">US$4.99购买</a></p>
@@ -122,6 +123,33 @@
             </div>
           </figure>
         </article>
+
+        <article class="feature">
+          <div class="feature-text">
+            <h2>恢复保存<span class="nobr">的布局</span></h2>
+            <p id="recall-description">把一个窗口放在左边，另外两个在右边上下排列。保存布局，下次就能让三个窗口回<span class="nobr">到原位。</span></p>
+          </div>
+          <figure class="mini-fig recall" role="img" aria-labelledby="recall-description">
+            <div class="mini" aria-hidden="true">
+              <div class="mw t1 focus recall-a"></div>
+              <div class="mw t2 recall-b"></div>
+              <div class="mw t3 recall-c"></div>
+            </div>
+          </figure>
+        </article>
+
+        <article class="feature">
+          <div class="feature-text">
+            <h2>手动并排的窗口也能一<span class="nobr">起调整</span></h2>
+            <p id="linked-description">把两个窗口手动并排放好。向右移动分隔线，左边的窗口变宽，右边的窗口跟<span class="nobr">着变窄。</span></p>
+          </div>
+          <figure class="mini-fig linked" role="img" aria-labelledby="linked-description">
+            <div class="mini" aria-hidden="true">
+              <div class="mw t1 focus linked-a"></div>
+              <div class="mw t2 linked-b"></div>
+            </div>
+          </figure>
+        </article>
       </div>
     </section>
 
@@ -162,7 +190,7 @@
             <li><h3>恰到好处<span class="nobr">的动画</span></h3><p>窗口平滑地滑到位，无处可去时轻轻回弹。速度可调，也可<span class="nobr">以关掉。</span></p></li>
             <li><h3>横屏竖屏<span class="nobr">都合适</span></h3><p>窗口填不满网格时，可以选择最后一个窗口竖向还是横向铺开：横屏用列优先，竖屏用<span class="nobr">行优先。</span></p></li>
             <li><h3>留点呼<span class="nobr">吸空间</span></h3><p>在窗口之间和屏幕边缘留出间距，阴影不会叠成一道<span class="nobr">道黑缝。</span></p></li>
-            <li><h3>支持你<span class="nobr">的语言</span></h3><p>English、简体中文、繁體中文、日本語、Français、Español、Português和Deutsch。</p></li>
+            <li><h3>支持你<span class="nobr">的语言</span></h3><p>English、简体中文、繁體中文、日本語、한국어、Français、Español、Português和Deutsch。</p></li>
             <li><h3>注<span class="nobr">重隐私</span></h3><p>无需账户，不做统计。只有许可证验证和检查更新<span class="nobr">会联网。</span></p></li>
           </ul>
         </div>
@@ -183,7 +211,7 @@
           </ul>
           <div class="price-actions">
             <a id="buy" class="button primary" href="https://checkout.dodopayments.com/buy/pdt_0NrGPyMUoa4o9eIOWl0Jf?quantity=1&amp;redirect_url=https%3A%2F%2Fpiccolo.damao.io%2Fzh-hans%2Fthanks%2F">购买</a>
-            <a class="button" href="../downloads/Piccolo-1.0.0.zip">下载</a>
+            <a class="button" href="../downloads/Piccolo-1.1.0.zip">下载</a>
           </div>
           <p class="fine">订单由记录商户<a href="https://dodopayments.com">Dodo Payments</a>处理，负责付款、税务<span class="nobr">和发票。</span></p>
         </div>
@@ -201,6 +229,10 @@
           <div>
             <h3>为什么Piccolo需要辅助功<span class="nobr">能权限？</span></h3>
             <p>Piccolo通过macOS辅助功能API移动和调整其他应用的窗口，没有这个权限就无法移动任何窗口。它只用这个权限读取和更改窗口的位置与大小。你可以在“系统设置”>“隐私与安全性”>“辅助功能”<span class="nobr">中授权。</span></p>
+          </div>
+          <div>
+            <h3>Piccolo如何处理全屏幕窗口和无法调整大小<span class="nobr">的窗口？</span></h3>
+            <p><a href="compatibility/">兼容性记录</a>按测量过的macOS版本列出了每个动作对这类窗口的效果、快捷键需要多长时间，以及Piccolo占用多<span class="nobr">少内存。</span></p>
           </div>
           <div>
             <h3>哪些数据会离<span class="nobr">开我的Mac？</span></h3>
@@ -232,6 +264,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <nav aria-label="法律与支持">
+        <a href="compatibility/">兼容性</a>
         <a href="../terms.html">服务条款</a>
         <a href="../privacy.html">隐私政策</a>
         <a href="../refunds.html">退款政策</a>
@@ -242,6 +275,7 @@
         <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans" aria-current="page">简体中文</a>
         <a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a>
         <a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+        <a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
         <a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
         <a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a>
         <a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a>

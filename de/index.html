@@ -11,6 +11,7 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://piccolo.damao.io/zh-hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://piccolo.damao.io/zh-hant/">
   <link rel="alternate" hreflang="ja" href="https://piccolo.damao.io/ja/">
+  <link rel="alternate" hreflang="ko" href="https://piccolo.damao.io/ko/">
   <link rel="alternate" hreflang="fr" href="https://piccolo.damao.io/fr/">
   <link rel="alternate" hreflang="es" href="https://piccolo.damao.io/es/">
   <link rel="alternate" hreflang="pt-BR" href="https://piccolo.damao.io/pt-br/">
@@ -38,7 +39,7 @@
         <h1><span>Die Fensterverwaltung,</span> <span>die macOS fehlt</span></h1>
         <p class="lead"><span>Piccolo ordnet die zuletzt benutzten Fenster an</span> <span>und hält deinen Schreibtisch aufgeräumt, alles mit der Tastatur.</span></p>
         <div class="actions">
-          <a class="button primary" href="../downloads/Piccolo-1.0.0.zip">Kostenlose Testversion laden</a>
+          <a class="button primary" href="../downloads/Piccolo-1.1.0.zip">Kostenlose Testversion laden</a>
         </div>
         <p class="hero-fine">14 Tage kostenlos, ohne Kreditkarte<br>
           <a href="#pricing">Für 4,99 US$ kaufen</a></p>
@@ -122,6 +123,33 @@
             </div>
           </figure>
         </article>
+
+        <article class="feature">
+          <div class="feature-text">
+            <h2>Layout abrufen</h2>
+            <p id="recall-description">Speichere ein Layout mit einem Fenster links und zwei übereinander rechts. Wenn du es wieder aufrufst, kehren alle drei an ihren Platz zurück.</p>
+          </div>
+          <figure class="mini-fig recall" role="img" aria-labelledby="recall-description">
+            <div class="mini" aria-hidden="true">
+              <div class="mw t1 focus recall-a"></div>
+              <div class="mw t2 recall-b"></div>
+              <div class="mw t3 recall-c"></div>
+            </div>
+          </figure>
+        </article>
+
+        <article class="feature">
+          <div class="feature-text">
+            <h2>Mehr Platz links</h2>
+            <p id="linked-description">Setze zwei Fenster nebeneinander. Verschiebst du die Trennlinie nach rechts, wird das linke Fenster breiter und das rechte schmaler.</p>
+          </div>
+          <figure class="mini-fig linked" role="img" aria-labelledby="linked-description">
+            <div class="mini" aria-hidden="true">
+              <div class="mw t1 focus linked-a"></div>
+              <div class="mw t2 linked-b"></div>
+            </div>
+          </figure>
+        </article>
       </div>
     </section>
 
@@ -162,7 +190,7 @@
             <li><h3>Bewegung, die sich richtig anfühlt</h3><p>Fenster gleiten an ihren Platz und federn sanft zurück, wenn es nicht weitergeht. Wähle das Tempo oder schalte es aus.</p></li>
             <li><h3>Für breite und hohe Displays</h3><p>Füllen die Fenster das Raster nicht, wählst du, ob sich das letzte nach unten oder zur Seite streckt: Spalten zuerst für ein breites Display, Zeilen zuerst für ein hochkant gestelltes.</p></li>
             <li><h3>Luft zum Atmen</h3><p>Lass Abstand zwischen den Fenstern und zu den Rändern, damit sich Schatten nicht zu dunklen Fugen stapeln.</p></li>
-            <li><h3>Spricht deine Sprache</h3><p>English, 简体中文, 繁體中文, 日本語, Français, Español, Português und Deutsch.</p></li>
+            <li><h3>Spricht deine Sprache</h3><p>English, 简体中文, 繁體中文, 日本語, 한국어, Français, Español, Português und Deutsch.</p></li>
             <li><h3>Privat</h3><p>Kein Konto, keine Analyse. Nur die Lizenzprüfung und die Suche nach Updates gehen online.</p></li>
           </ul>
         </div>
@@ -183,7 +211,7 @@
           </ul>
           <div class="price-actions">
             <a id="buy" class="button primary" href="https://checkout.dodopayments.com/buy/pdt_0NrGPyMUoa4o9eIOWl0Jf?quantity=1&amp;redirect_url=https%3A%2F%2Fpiccolo.damao.io%2Fde%2Fthanks%2F">Kaufen</a>
-            <a class="button" href="../downloads/Piccolo-1.0.0.zip">Herunterladen</a>
+            <a class="button" href="../downloads/Piccolo-1.1.0.zip">Herunterladen</a>
           </div>
           <p class="fine">Bestellungen wickelt <a href="https://dodopayments.com">Dodo Payments</a> als Händler ab, einschließlich Zahlung, Steuern und Rechnungen.</p>
         </div>
@@ -201,6 +229,10 @@
           <div>
             <h3>Warum braucht Piccolo die Bedienungshilfen?</h3>
             <p>Piccolo bewegt Fenster anderer Apps und ändert ihre Größe über die Bedienungshilfen-API von macOS; ohne die Berechtigung bewegt sich kein Fenster. Piccolo nutzt sie nur, um Position und Größe von Fenstern zu lesen und zu ändern. Du erlaubst sie unter Systemeinstellungen, Datenschutz &amp; Sicherheit, Bedienungshilfen.</p>
+          </div>
+          <div>
+            <h3>Was macht Piccolo mit Fenstern im Vollbildmodus und Fenstern fester Größe?</h3>
+            <p>Der <a href="compatibility/">Kompatibilitätsbericht</a> zeigt für jede gemessene macOS-Version, was jede Aktion mit solchen Fenstern macht, wie lange ein Tastaturkurzbefehl dauert und wie viel Speicher Piccolo belegt.</p>
           </div>
           <div>
             <h3>Was verlässt meinen Mac?</h3>
@@ -232,6 +264,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <nav aria-label="Rechtliches und Support">
+        <a href="compatibility/">Kompatibilität</a>
         <a href="../terms.html">Nutzungsbedingungen</a>
         <a href="../privacy.html">Datenschutzerklärung</a>
         <a href="../refunds.html">Erstattungsrichtlinie</a>
@@ -242,6 +275,7 @@
         <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a>
         <a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a>
         <a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+        <a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
         <a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
         <a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a>
         <a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a>

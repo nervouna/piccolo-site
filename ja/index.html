@@ -11,6 +11,7 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://piccolo.damao.io/zh-hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://piccolo.damao.io/zh-hant/">
   <link rel="alternate" hreflang="ja" href="https://piccolo.damao.io/ja/">
+  <link rel="alternate" hreflang="ko" href="https://piccolo.damao.io/ko/">
   <link rel="alternate" hreflang="fr" href="https://piccolo.damao.io/fr/">
   <link rel="alternate" hreflang="es" href="https://piccolo.damao.io/es/">
   <link rel="alternate" hreflang="pt-BR" href="https://piccolo.damao.io/pt-br/">
@@ -38,7 +39,7 @@
         <h1><span>macOSに最<span class="nobr">初から</span></span><span>欲しかったウインド<span class="nobr">ウ管理</span></span></h1>
         <p class="lead"><span>Piccoloは直前に使ったウインドウ<span class="nobr">を並べ、</span></span><span>キーボードだけでデスクトップを整<span class="nobr">えます。</span></span></p>
         <div class="actions">
-          <a class="button primary" href="../downloads/Piccolo-1.0.0.zip">無料体験版をダウンロード</a>
+          <a class="button primary" href="../downloads/Piccolo-1.1.0.zip">無料体験版をダウンロード</a>
         </div>
         <p class="hero-fine">14日間無料、クレジットカー<span class="nobr">ド不要</span><br>
           <a href="#pricing">US$4.99<span class="nobr">で購入</span></a></p>
@@ -122,6 +123,33 @@
             </div>
           </figure>
         </article>
+
+        <article class="feature">
+          <div class="feature-text">
+            <h2>保存したレイアウトを呼<span class="nobr">び出す</span></h2>
+            <p id="recall-description">左にウインドウを1つ、右に2つ上下に並べて保存。次にレイアウトを呼び出すと、3つのウインドウが元の位置に戻<span class="nobr">ります。</span></p>
+          </div>
+          <figure class="mini-fig recall" role="img" aria-labelledby="recall-description">
+            <div class="mini" aria-hidden="true">
+              <div class="mw t1 focus recall-a"></div>
+              <div class="mw t2 recall-b"></div>
+              <div class="mw t3 recall-c"></div>
+            </div>
+          </figure>
+        </article>
+
+        <article class="feature">
+          <div class="feature-text">
+            <h2>手動で並べたウインドウも一緒<span class="nobr">に調整</span></h2>
+            <p id="linked-description">ウインドウを2つ自分で横に並べます。区切り線を右に動かすと、左のウインドウが広がり、右のウインドウが狭くな<span class="nobr">ります。</span></p>
+          </div>
+          <figure class="mini-fig linked" role="img" aria-labelledby="linked-description">
+            <div class="mini" aria-hidden="true">
+              <div class="mw t1 focus linked-a"></div>
+              <div class="mw t2 linked-b"></div>
+            </div>
+          </figure>
+        </article>
       </div>
     </section>
 
@@ -162,7 +190,7 @@
             <li><h3>心地よいアニメー<span class="nobr">ション</span></h3><p>ウインドウはなめらかに収まり、行き先がないときはやさしく跳ね返ります。速さは選べて、オフにもで<span class="nobr">きます。</span></p></li>
             <li><h3>横長にも縦<span class="nobr">長にも</span></h3><p>ウインドウがグリッドを埋めきらないとき、最後の1つを縦に伸ばすか横に伸ばすかを選べます。横長のディスプレイには列優先、縦置きには<span class="nobr">行優先。</span></p></li>
             <li><h3>ゆとりのあ<span class="nobr">る間隔</span></h3><p>ウインドウの間と画面の端にすき間を空けて、影が重なって黒い筋になるのを防<span class="nobr">ぎます。</span></p></li>
-            <li><h3>あなたの<span class="nobr">言語で</span></h3><p>English、简体中文、繁體中文、日本語、Français、Español、Português、Deutsch。</p></li>
+            <li><h3>あなたの<span class="nobr">言語で</span></h3><p>English、简体中文、繁體中文、日本語、한국어、Français、Español、Português、Deutsch。</p></li>
             <li><h3>プライバシ<span class="nobr">ー重視</span></h3><p>アカウント不要、解析なし。ネットに接続するのはライセンス確認とアップデート確認だ<span class="nobr">けです。</span></p></li>
           </ul>
         </div>
@@ -183,7 +211,7 @@
           </ul>
           <div class="price-actions">
             <a id="buy" class="button primary" href="https://checkout.dodopayments.com/buy/pdt_0NrGPyMUoa4o9eIOWl0Jf?quantity=1&amp;redirect_url=https%3A%2F%2Fpiccolo.damao.io%2Fja%2Fthanks%2F">購入</a>
-            <a class="button" href="../downloads/Piccolo-1.0.0.zip">ダウンロード</a>
+            <a class="button" href="../downloads/Piccolo-1.1.0.zip">ダウンロード</a>
           </div>
           <p class="fine">ご注文は販売事業者である<a href="https://dodopayments.com">Dodo Payments</a>が処理し、決済、税金、請求書を扱<span class="nobr">います。</span></p>
         </div>
@@ -201,6 +229,10 @@
           <div>
             <h3>なぜアクセシビリティの許可が必要なの<span class="nobr">ですか？</span></h3>
             <p>PiccoloはmacOSのアクセシビリティAPIで他のAppのウインドウを移動・サイズ変更するため、許可がないとウインドウは動きません。ウインドウの位置とサイズの読み取りと変更にだけ使います。「システム設定」>「プライバシーとセキュリティ」>「アクセシビリティ」で許可で<span class="nobr">きます。</span></p>
+          </div>
+          <div>
+            <h3>フルスクリーンのウインドウやサイズを変更できないウインドウはどうなり<span class="nobr">ますか？</span></h3>
+            <p><a href="compatibility/">互換性の記録</a>に、計測したmacOSのリリースごとに、各アクションがそうしたウインドウに何をするか、ショートカットにかかる時間、Piccoloのメモリ使用量をまとめて<span class="nobr">います。</span></p>
           </div>
           <div>
             <h3>Macの外に送られるデ<span class="nobr">ータは？</span></h3>
@@ -232,6 +264,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <nav aria-label="規約とサポート">
+        <a href="compatibility/">互換性</a>
         <a href="../terms.html">利用規約</a>
         <a href="../privacy.html">プライバシーポリシー</a>
         <a href="../refunds.html">返金ポリシー</a>
@@ -242,6 +275,7 @@
         <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a>
         <a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a>
         <a href="../ja/" hreflang="ja" lang="ja" data-lang="ja" aria-current="page">日本語</a>
+        <a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
         <a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
         <a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a>
         <a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a>

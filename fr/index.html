@@ -11,6 +11,7 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://piccolo.damao.io/zh-hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://piccolo.damao.io/zh-hant/">
   <link rel="alternate" hreflang="ja" href="https://piccolo.damao.io/ja/">
+  <link rel="alternate" hreflang="ko" href="https://piccolo.damao.io/ko/">
   <link rel="alternate" hreflang="fr" href="https://piccolo.damao.io/fr/">
   <link rel="alternate" hreflang="es" href="https://piccolo.damao.io/es/">
   <link rel="alternate" hreflang="pt-BR" href="https://piccolo.damao.io/pt-br/">
@@ -38,7 +39,7 @@
         <h1><span>La gestion des fenêtres</span> <span>que macOS aurait dû offrir</span></h1>
         <p class="lead"><span>Piccolo dispose les fenêtres que vous venez d’utiliser</span> <span>et garde votre bureau en ordre, le tout au clavier.</span></p>
         <div class="actions">
-          <a class="button primary" href="../downloads/Piccolo-1.0.0.zip">Télécharger l’essai gratuit</a>
+          <a class="button primary" href="../downloads/Piccolo-1.1.0.zip">Télécharger l’essai gratuit</a>
         </div>
         <p class="hero-fine">Gratuit pendant 14 jours, sans carte bancaire<br>
           <a href="#pricing">Acheter pour 4,99 $ US</a></p>
@@ -122,6 +123,33 @@
             </div>
           </figure>
         </article>
+
+        <article class="feature">
+          <div class="feature-text">
+            <h2>Retrouvez votre disposition</h2>
+            <p id="recall-description">Enregistrez une disposition avec une fenêtre à gauche et deux à droite, l’une au-dessus de l’autre. Rappelez-la pour remettre chaque fenêtre à sa place.</p>
+          </div>
+          <figure class="mini-fig recall" role="img" aria-labelledby="recall-description">
+            <div class="mini" aria-hidden="true">
+              <div class="mw t1 focus recall-a"></div>
+              <div class="mw t2 recall-b"></div>
+              <div class="mw t3 recall-c"></div>
+            </div>
+          </figure>
+        </article>
+
+        <article class="feature">
+          <div class="feature-text">
+            <h2>Ajustez les fenêtres placées à la main</h2>
+            <p id="linked-description">Placez deux fenêtres côte à côte. Déplacez le séparateur vers la droite pour élargir la fenêtre de gauche et rétrécir celle de droite.</p>
+          </div>
+          <figure class="mini-fig linked" role="img" aria-labelledby="linked-description">
+            <div class="mini" aria-hidden="true">
+              <div class="mw t1 focus linked-a"></div>
+              <div class="mw t2 linked-b"></div>
+            </div>
+          </figure>
+        </article>
       </div>
     </section>
 
@@ -162,7 +190,7 @@
             <li><h3>Des animations justes</h3><p>Les fenêtres glissent en place et rebondissent doucement quand elles ne peuvent pas aller plus loin. Choisissez la vitesse, ou désactivez-les.</p></li>
             <li><h3>Pour écrans larges et verticaux</h3><p>Quand les fenêtres ne remplissent pas la grille, choisissez si la dernière s’étire en hauteur ou en largeur : colonnes d’abord pour un écran large, lignes d’abord pour un écran vertical.</p></li>
             <li><h3>De l’air entre les fenêtres</h3><p>Laissez une marge entre les fenêtres et autour des bords, pour que les ombres ne forment pas de traits sombres.</p></li>
-            <li><h3>Parle votre langue</h3><p>English, 简体中文, 繁體中文, 日本語, Français, Español, Português et Deutsch.</p></li>
+            <li><h3>Parle votre langue</h3><p>English, 简体中文, 繁體中文, 日本語, 한국어, Français, Español, Português et Deutsch.</p></li>
             <li><h3>Respect de la vie privée</h3><p>Pas de compte, pas d’analyse. Seules la vérification de licence et celle des mises à jour passent par Internet.</p></li>
           </ul>
         </div>
@@ -183,7 +211,7 @@
           </ul>
           <div class="price-actions">
             <a id="buy" class="button primary" href="https://checkout.dodopayments.com/buy/pdt_0NrGPyMUoa4o9eIOWl0Jf?quantity=1&amp;redirect_url=https%3A%2F%2Fpiccolo.damao.io%2Ffr%2Fthanks%2F">Acheter</a>
-            <a class="button" href="../downloads/Piccolo-1.0.0.zip">Télécharger</a>
+            <a class="button" href="../downloads/Piccolo-1.1.0.zip">Télécharger</a>
           </div>
           <p class="fine">Les commandes sont traitées par <a href="https://dodopayments.com">Dodo Payments</a>, revendeur officiel, qui gère le paiement, les taxes et les factures.</p>
         </div>
@@ -201,6 +229,10 @@
           <div>
             <h3>Pourquoi Piccolo a-t-il besoin de l’Accessibilité ?</h3>
             <p>Piccolo déplace et redimensionne les fenêtres des autres apps via l’API Accessibilité de macOS, et sans cette autorisation aucune fenêtre ne bouge. Il s’en sert uniquement pour lire et modifier la position et la taille des fenêtres. Vous l’accordez dans Réglages Système, Confidentialité et sécurité, Accessibilité.</p>
+          </div>
+          <div>
+            <h3>Que fait Piccolo avec les fenêtres en plein écran et celles qu’on ne peut pas redimensionner ?</h3>
+            <p>Le <a href="compatibility/">relevé de compatibilité</a> indique, pour chaque version de macOS mesurée, ce que fait chaque action avec ces fenêtres, le temps que prend un raccourci et la mémoire qu’utilise Piccolo.</p>
           </div>
           <div>
             <h3>Qu’est-ce qui quitte mon Mac ?</h3>
@@ -232,6 +264,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <nav aria-label="Mentions légales et assistance">
+        <a href="compatibility/">Compatibilité</a>
         <a href="../terms.html">Conditions d’utilisation</a>
         <a href="../privacy.html">Politique de confidentialité</a>
         <a href="../refunds.html">Politique de remboursement</a>
@@ -242,6 +275,7 @@
         <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a>
         <a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a>
         <a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+        <a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
         <a href="../fr/" hreflang="fr" lang="fr" data-lang="fr" aria-current="page">Français</a>
         <a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a>
         <a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a>

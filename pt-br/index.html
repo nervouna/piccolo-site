@@ -11,6 +11,7 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://piccolo.damao.io/zh-hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://piccolo.damao.io/zh-hant/">
   <link rel="alternate" hreflang="ja" href="https://piccolo.damao.io/ja/">
+  <link rel="alternate" hreflang="ko" href="https://piccolo.damao.io/ko/">
   <link rel="alternate" hreflang="fr" href="https://piccolo.damao.io/fr/">
   <link rel="alternate" hreflang="es" href="https://piccolo.damao.io/es/">
   <link rel="alternate" hreflang="pt-BR" href="https://piccolo.damao.io/pt-br/">
@@ -38,7 +39,7 @@
         <h1><span>O gerenciamento de janelas</span> <span>que o macOS deveria ter</span></h1>
         <p class="lead"><span>O Piccolo organiza as janelas que você acabou de usar</span> <span>e mantém sua mesa arrumada, tudo pelo teclado.</span></p>
         <div class="actions">
-          <a class="button primary" href="../downloads/Piccolo-1.0.0.zip">Baixar o teste grátis</a>
+          <a class="button primary" href="../downloads/Piccolo-1.1.0.zip">Baixar o teste grátis</a>
         </div>
         <p class="hero-fine">Grátis por 14 dias, sem cartão de crédito<br>
           <a href="#pricing">Comprar por US$ 4,99</a></p>
@@ -122,6 +123,33 @@
             </div>
           </figure>
         </article>
+
+        <article class="feature">
+          <div class="feature-text">
+            <h2>Recupere um layout salvo</h2>
+            <p id="recall-description">Salve um layout com uma janela à esquerda e duas à direita, uma acima da outra. Ao recuperar o layout, cada janela volta ao seu lugar.</p>
+          </div>
+          <figure class="mini-fig recall" role="img" aria-labelledby="recall-description">
+            <div class="mini" aria-hidden="true">
+              <div class="mw t1 focus recall-a"></div>
+              <div class="mw t2 recall-b"></div>
+              <div class="mw t3 recall-c"></div>
+            </div>
+          </figure>
+        </article>
+
+        <article class="feature">
+          <div class="feature-text">
+            <h2>Ajuste as janelas organizadas à mão</h2>
+            <p id="linked-description">Coloque duas janelas lado a lado. Ao mover o divisor para a direita, a janela da esquerda se alarga e a da direita fica mais estreita.</p>
+          </div>
+          <figure class="mini-fig linked" role="img" aria-labelledby="linked-description">
+            <div class="mini" aria-hidden="true">
+              <div class="mw t1 focus linked-a"></div>
+              <div class="mw t2 linked-b"></div>
+            </div>
+          </figure>
+        </article>
       </div>
     </section>
 
@@ -162,7 +190,7 @@
             <li><h3>Animações na medida</h3><p>As janelas deslizam até o lugar e quicam de leve quando não há para onde ir. Escolha a velocidade ou desative.</p></li>
             <li><h3>Para telas largas e verticais</h3><p>Quando as janelas não preenchem a grade, escolha se a última se estica para baixo ou para o lado: colunas primeiro para uma tela larga, linhas primeiro para uma vertical.</p></li>
             <li><h3>Espaço para respirar</h3><p>Deixe uma margem entre as janelas e nas bordas, para que as sombras não se acumulem em faixas escuras.</p></li>
-            <li><h3>Fala o seu idioma</h3><p>English, 简体中文, 繁體中文, 日本語, Français, Español, Português e Deutsch.</p></li>
+            <li><h3>Fala o seu idioma</h3><p>English, 简体中文, 繁體中文, 日本語, 한국어, Français, Español, Português e Deutsch.</p></li>
             <li><h3>Privado</h3><p>Sem conta, sem análises. Só a verificação da licença e a de atualizações usam a internet.</p></li>
           </ul>
         </div>
@@ -183,7 +211,7 @@
           </ul>
           <div class="price-actions">
             <a id="buy" class="button primary" href="https://checkout.dodopayments.com/buy/pdt_0NrGPyMUoa4o9eIOWl0Jf?quantity=1&amp;redirect_url=https%3A%2F%2Fpiccolo.damao.io%2Fpt-br%2Fthanks%2F">Comprar</a>
-            <a class="button" href="../downloads/Piccolo-1.0.0.zip">Baixar</a>
+            <a class="button" href="../downloads/Piccolo-1.1.0.zip">Baixar</a>
           </div>
           <p class="fine">Os pedidos são processados pela <a href="https://dodopayments.com">Dodo Payments</a>, revendedora oficial, que cuida do pagamento, dos impostos e das notas.</p>
         </div>
@@ -201,6 +229,10 @@
           <div>
             <h3>Por que o Piccolo precisa de Acessibilidade?</h3>
             <p>O Piccolo move e redimensiona as janelas de outros apps pela API de Acessibilidade do macOS, e sem a permissão nenhuma janela se move. Ele a usa só para ler e mudar a posição e o tamanho das janelas. Você permite em Ajustes do Sistema, Privacidade e Segurança, Acessibilidade.</p>
+          </div>
+          <div>
+            <h3>O que o Piccolo faz com janelas em tela cheia e janelas que não podem ser redimensionadas?</h3>
+            <p>O <a href="compatibility/">registro de compatibilidade</a> mostra, para cada versão do macOS medida, o que cada ação faz com essas janelas, quanto tempo um atalho leva e quanta memória o Piccolo usa.</p>
           </div>
           <div>
             <h3>O que sai do meu Mac?</h3>
@@ -232,6 +264,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <nav aria-label="Informações legais e suporte">
+        <a href="compatibility/">Compatibilidade</a>
         <a href="../terms.html">Termos de Serviço</a>
         <a href="../privacy.html">Política de Privacidade</a>
         <a href="../refunds.html">Política de Reembolso</a>
@@ -242,6 +275,7 @@
         <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans">简体中文</a>
         <a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a>
         <a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+        <a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
         <a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
         <a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a>
         <a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR" aria-current="page">Português (Brasil)</a>
