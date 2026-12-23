@@ -24,7 +24,7 @@ SITE = "https://piccolo.damao.io/"
 # the thank-you page in the language of the page they bought on.
 CHECKOUT = "https://checkout.dodopayments.com/buy/pdt_0NrGPyMUoa4o9eIOWl0Jf"
 # The archive the Download buttons and the thank-you page link to.
-DOWNLOAD = "downloads/Piccolo-1.0.0.zip"
+DOWNLOAD = "downloads/Piccolo-1.1.0.zip"
 
 # (strings file, output directory, hreflang, name in its own language)
 LANGUAGES = [
