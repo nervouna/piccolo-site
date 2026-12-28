@@ -123,6 +123,29 @@
             <tr><th scope="row"><span>日常的に21時間48分使ったあと（バージョン1.0.0 (2)）</span></th><td>20 MB</td></tr>
           </tbody>
         </table>
+
+        <h3 id="shortcuts-1-2">Piccolo 1.2でショートカットを連打したときの所<span class="nobr">要時間</span></h3>
+        <p>アニメーションが「中」（デフォルト）または「速い」の場合、連打後にウインドウが収まるまでの時間が短くなりました。動き始めが早くなるとは限りません。1回だけ押した場合はほぼ変わらず、アニメーションをオフにして連打した場合は少し長くなり<span class="nobr">ました。</span></p>
+        <p>各欄にはPiccolo 1.1.0と1.2開発版の結果を順に示します。どちらも同じMacBook Pro（M1 Pro）で動かしたDebugビルドです。2×のディスプレイを2台接続し、メインの使用可能領域は2560×1410ポイントです。各ビルドと速度で各操作を30回ずつシミュレートしました。キーを押す長さは40ミリ秒、押し始めの間隔は80ミリ秒を目安とし、プレビューはオン、連続移動はオフ、ウインドウの隙間はゼロにし<span class="nobr">ました。</span></p>
+        <p>最初のキー押下を要求してから、ウインドウサーバが報告する位置とサイズが目標の1ポイント以内に収まり、30ミリ秒間変化しなくなる時点までを測りました。1回押すテストでは左右の半分を交互に選び、区切り線は4回の連打で50/50から70/30に移動<span class="nobr">します。</span></p>
+        <table class="figures stack">
+          <thead><tr><th scope="col">ウインドウのアニメーション</th><th scope="col">中央値</th><th scope="col">90パーセンタイル</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span>中</span><small>半分 × 1</small></th><td data-label="中央値">307.576 → 305.697 ms</td><td data-label="90パーセンタイル">313.294 → 311.874 ms</td></tr>
+            <tr><th scope="row"><span>中</span><small>左半分 × 3</small></th><td data-label="中央値">832.778 → 466.294 ms</td><td data-label="90パーセンタイル">838.287 → 486.117 ms</td></tr>
+            <tr><th scope="row"><span>中</span><small>区切り線を右に移動 × 4</small></th><td data-label="中央値">1085.839 → 573.411 ms</td><td data-label="90パーセンタイル">1093.507 → 591.243 ms</td></tr>
+            <tr><th scope="row"><span>速い</span><small>半分 × 1</small></th><td data-label="中央値">208.831 → 207.366 ms</td><td data-label="90パーセンタイル">211.792 → 213.109 ms</td></tr>
+            <tr><th scope="row"><span>速い</span><small>左半分 × 3</small></th><td data-label="中央値">536.639 → 390.359 ms</td><td data-label="90パーセンタイル">543.638 → 401.252 ms</td></tr>
+            <tr><th scope="row"><span>速い</span><small>区切り線を右に移動 × 4</small></th><td data-label="中央値">705.392 → 487.316 ms</td><td data-label="90パーセンタイル">720.673 → 503.334 ms</td></tr>
+            <tr><th scope="row"><span>オフ</span><small>半分 × 1</small></th><td data-label="中央値">59.147 → 58.832 ms</td><td data-label="90パーセンタイル">62.155 → 62.563 ms</td></tr>
+            <tr><th scope="row"><span>オフ</span><small>左半分 × 3</small></th><td data-label="中央値">227.108 → 230.031 ms</td><td data-label="90パーセンタイル">231.257 → 235.516 ms</td></tr>
+            <tr><th scope="row"><span>オフ</span><small>区切り線を右に移動 × 4</small></th><td data-label="中央値">323.751 → 334.987 ms</td><td data-label="90パーセンタイル">329.902 → 340.040 ms</td></tr>
+          </tbody>
+        </table>
+        <p>以前の1.1.0のテストでは一度、65/35でタイムアウトしました。原因は不明です。1.2の区切り線のテストでは、90回すべてで70/30に達し<span class="nobr">ました。</span></p>
+
+        <h3>移動中のプレ<span class="nobr">ビュー</span></h3>
+        <p>別のテストではアニメーションを「遅い」にし、左に移動中に「右半分」を長押ししました。アニメーション変更前後の1.2のDebugビルドでそれぞれ30回試すと、長押しを要求してからウインドウサーバが最初にハイライトを報告するまでの中央値は378.812ミリ秒から230.891ミリ秒に、90パーセンタイルは392.038ミリ秒から238.993ミリ秒に短縮しました。どちらもプレビュー前の待ち時間200ミリ秒を含<span class="nobr">みます。</span></p>
       </section>
     </div>
   </main>

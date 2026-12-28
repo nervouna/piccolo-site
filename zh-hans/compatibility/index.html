@@ -123,6 +123,29 @@
             <tr><th scope="row"><span>日常使用21小时48分钟后（版本1.0.0 (2)）</span></th><td>20 MB</td></tr>
           </tbody>
         </table>
+
+        <h3 id="shortcuts-1-2">Piccolo 1.2的快捷键连<span class="nobr">按实测</span></h3>
+        <p>动画速度设为「中」（默认）或「快」时，连按后窗口能更快停稳，但开始移动的时间不一定提前。单按一次的耗时变化很小。关闭动画时，连按后反而要多等<span class="nobr">一会儿。</span></p>
+        <p>每组数字依次为Piccolo 1.1.0和1.2开发版的结果。两个Debug构建都在同一台MacBook Pro（M1 Pro）上测试，连接两台2×显示器，主屏可用区域为2560×1410点。每个版本、每档动画速度下，每组操作各模拟30次。每次计划按住40毫秒，两次按下间隔80毫秒。预览开启，连续移动关闭，窗口间<span class="nobr">距为零。</span></p>
+        <p>从首次发出按键请求开始计时。窗口服务器报告的位置和大小与目标相差不超过1点，且连续30毫秒不变，就以这段时间的起点为准。单按时左右半屏交替，分隔线连按四次则从对半分变为<span class="nobr">七三分。</span></p>
+        <table class="figures stack">
+          <thead><tr><th scope="col">窗口动画</th><th scope="col">中位数</th><th scope="col">第90百分位</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span>中</span><small>半屏 × 1</small></th><td data-label="中位数">307.576 → 305.697 ms</td><td data-label="第90百分位">313.294 → 311.874 ms</td></tr>
+            <tr><th scope="row"><span>中</span><small>左半屏 × 3</small></th><td data-label="中位数">832.778 → 466.294 ms</td><td data-label="第90百分位">838.287 → 486.117 ms</td></tr>
+            <tr><th scope="row"><span>中</span><small>向右移动分隔线 × 4</small></th><td data-label="中位数">1085.839 → 573.411 ms</td><td data-label="第90百分位">1093.507 → 591.243 ms</td></tr>
+            <tr><th scope="row"><span>快</span><small>半屏 × 1</small></th><td data-label="中位数">208.831 → 207.366 ms</td><td data-label="第90百分位">211.792 → 213.109 ms</td></tr>
+            <tr><th scope="row"><span>快</span><small>左半屏 × 3</small></th><td data-label="中位数">536.639 → 390.359 ms</td><td data-label="第90百分位">543.638 → 401.252 ms</td></tr>
+            <tr><th scope="row"><span>快</span><small>向右移动分隔线 × 4</small></th><td data-label="中位数">705.392 → 487.316 ms</td><td data-label="第90百分位">720.673 → 503.334 ms</td></tr>
+            <tr><th scope="row"><span>关闭</span><small>半屏 × 1</small></th><td data-label="中位数">59.147 → 58.832 ms</td><td data-label="第90百分位">62.155 → 62.563 ms</td></tr>
+            <tr><th scope="row"><span>关闭</span><small>左半屏 × 3</small></th><td data-label="中位数">227.108 → 230.031 ms</td><td data-label="第90百分位">231.257 → 235.516 ms</td></tr>
+            <tr><th scope="row"><span>关闭</span><small>向右移动分隔线 × 4</small></th><td data-label="中位数">323.751 → 334.987 ms</td><td data-label="第90百分位">329.902 → 340.040 ms</td></tr>
+          </tbody>
+        </table>
+        <p>此前有一次1.1.0测试超时，分隔线停在65/35，原因尚不清楚。1.2的90组分隔线测试都<span class="nobr">到达了70/30。</span></p>
+
+        <h3>移动中的窗<span class="nobr">口预览</span></h3>
+        <p>另一次测试把动画设为「慢」，在窗口向左移动时按住「右半屏」快捷键。动画改动前后的两个1.2开发版Debug构建各模拟30次。从发出长按请求到窗口服务器首次报告高亮框，中位数从378.812毫秒降到230.891毫秒，第90百分位从392.038毫秒降到238.993毫秒，均包含预览前的200毫秒等<span class="nobr">待时间。</span></p>
       </section>
     </div>
   </main>
