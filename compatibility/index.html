@@ -142,6 +142,29 @@
             <tr><th scope="row"><span>After 21 hours 48 minutes of daily use (version 1.0.0 (2))</span></th><td>20 MB</td></tr>
           </tbody>
         </table>
+
+        <h3 id="shortcuts-1-2">Repeated shortcuts in Piccolo 1.2</h3>
+        <p>With Medium (the default) or Fast animation, windows settled sooner after a series of taps. They didn’t consistently start moving sooner. Single taps changed little, and repeated taps took slightly longer with animation off.</p>
+        <p>Each pair shows Piccolo 1.1.0 → 1.2 in development. Both were Debug builds on the same MacBook Pro (M1 Pro) with two 2× displays and 2560×1410 pt available on the primary display. We simulated each sequence 30 times per build and speed, aiming for 40 ms per tap and 80 ms between presses. Preview was on, repeat off and the window gap zero.</p>
+        <p>Timing starts at the first press request and ends when the window server first reports bounds within 1 pt of the target that stay unchanged for 30 ms. Single taps alternated left and right. Four divider taps moved the split from 50/50 to 70/30.</p>
+        <table class="figures stack">
+          <thead><tr><th scope="col">Window animation</th><th scope="col">Median</th><th scope="col">90th percentile</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span>Medium</span><small>Halves × 1</small></th><td data-label="Median">307.576 → 305.697 ms</td><td data-label="90th percentile">313.294 → 311.874 ms</td></tr>
+            <tr><th scope="row"><span>Medium</span><small>Left Half × 3</small></th><td data-label="Median">832.778 → 466.294 ms</td><td data-label="90th percentile">838.287 → 486.117 ms</td></tr>
+            <tr><th scope="row"><span>Medium</span><small>Move Divider Right × 4</small></th><td data-label="Median">1085.839 → 573.411 ms</td><td data-label="90th percentile">1093.507 → 591.243 ms</td></tr>
+            <tr><th scope="row"><span>Fast</span><small>Halves × 1</small></th><td data-label="Median">208.831 → 207.366 ms</td><td data-label="90th percentile">211.792 → 213.109 ms</td></tr>
+            <tr><th scope="row"><span>Fast</span><small>Left Half × 3</small></th><td data-label="Median">536.639 → 390.359 ms</td><td data-label="90th percentile">543.638 → 401.252 ms</td></tr>
+            <tr><th scope="row"><span>Fast</span><small>Move Divider Right × 4</small></th><td data-label="Median">705.392 → 487.316 ms</td><td data-label="90th percentile">720.673 → 503.334 ms</td></tr>
+            <tr><th scope="row"><span>Off</span><small>Halves × 1</small></th><td data-label="Median">59.147 → 58.832 ms</td><td data-label="90th percentile">62.155 → 62.563 ms</td></tr>
+            <tr><th scope="row"><span>Off</span><small>Left Half × 3</small></th><td data-label="Median">227.108 → 230.031 ms</td><td data-label="90th percentile">231.257 → 235.516 ms</td></tr>
+            <tr><th scope="row"><span>Off</span><small>Move Divider Right × 4</small></th><td data-label="Median">323.751 → 334.987 ms</td><td data-label="90th percentile">329.902 → 340.040 ms</td></tr>
+          </tbody>
+        </table>
+        <p>An earlier 1.1.0 run timed out at 65/35. The cause is unknown. All 90 divider sequences in the 1.2 run reached 70/30.</p>
+
+        <h3>Preview during a glide</h3>
+        <p>In a separate test we held Right Half during a Slow glide to the left. Across 30 holds per 1.2 Debug build, before and after the animation change, the median time from the hold request to the first highlight reported by the window server fell from 378.812 to 230.891 ms. The 90th percentile fell from 392.038 to 238.993 ms. Both include the 200 ms preview delay.</p>
       </section>
     </div>
   </main>

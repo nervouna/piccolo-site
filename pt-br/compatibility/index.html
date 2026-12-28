@@ -123,6 +123,29 @@
             <tr><th scope="row"><span>Depois de 21 horas e 48 minutos de uso diário (versão 1.0.0 (2))</span></th><td>20 MB</td></tr>
           </tbody>
         </table>
+
+        <h3 id="shortcuts-1-2">Atalhos em sequência no Piccolo 1.2</h3>
+        <p>Com a animação média (padrão) ou rápida, as janelas chegaram ao destino mais cedo após vários toques, embora nem sempre começassem a se mover antes. Com um só toque, a diferença foi pequena. Sem animação, as sequências demoraram um pouco mais.</p>
+        <p>Cada par mostra primeiro o Piccolo 1.1.0 e depois a versão 1.2 em desenvolvimento. Testamos as duas compilações Debug no mesmo MacBook Pro (M1 Pro), com duas telas em 2× e 2560×1410 pt disponíveis na principal. Simulamos cada sequência 30 vezes por versão e velocidade, com duração prevista de 40 ms por toque e 80 ms entre o início de um toque e o seguinte. A prévia estava ativa, a repetição desativada e a margem em zero.</p>
+        <p>A contagem vai do pedido do primeiro toque até o início dos 30 ms em que o servidor de janelas registra posição e tamanho estáveis, a no máximo 1 pt do destino. Os toques individuais alternaram entre as metades esquerda e direita. Quatro toques moveram o divisor de 50/50 para 70/30.</p>
+        <table class="figures stack">
+          <thead><tr><th scope="col">Animação de janelas</th><th scope="col">Mediana</th><th scope="col">Percentil 90</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span>Média</span><small>Metades × 1</small></th><td data-label="Mediana">307,576 → 305,697 ms</td><td data-label="Percentil 90">313,294 → 311,874 ms</td></tr>
+            <tr><th scope="row"><span>Média</span><small>Metade esquerda × 3</small></th><td data-label="Mediana">832,778 → 466,294 ms</td><td data-label="Percentil 90">838,287 → 486,117 ms</td></tr>
+            <tr><th scope="row"><span>Média</span><small>Mover divisor para a direita × 4</small></th><td data-label="Mediana">1085,839 → 573,411 ms</td><td data-label="Percentil 90">1093,507 → 591,243 ms</td></tr>
+            <tr><th scope="row"><span>Rápida</span><small>Metades × 1</small></th><td data-label="Mediana">208,831 → 207,366 ms</td><td data-label="Percentil 90">211,792 → 213,109 ms</td></tr>
+            <tr><th scope="row"><span>Rápida</span><small>Metade esquerda × 3</small></th><td data-label="Mediana">536,639 → 390,359 ms</td><td data-label="Percentil 90">543,638 → 401,252 ms</td></tr>
+            <tr><th scope="row"><span>Rápida</span><small>Mover divisor para a direita × 4</small></th><td data-label="Mediana">705,392 → 487,316 ms</td><td data-label="Percentil 90">720,673 → 503,334 ms</td></tr>
+            <tr><th scope="row"><span>Desativada</span><small>Metades × 1</small></th><td data-label="Mediana">59,147 → 58,832 ms</td><td data-label="Percentil 90">62,155 → 62,563 ms</td></tr>
+            <tr><th scope="row"><span>Desativada</span><small>Metade esquerda × 3</small></th><td data-label="Mediana">227,108 → 230,031 ms</td><td data-label="Percentil 90">231,257 → 235,516 ms</td></tr>
+            <tr><th scope="row"><span>Desativada</span><small>Mover divisor para a direita × 4</small></th><td data-label="Mediana">323,751 → 334,987 ms</td><td data-label="Percentil 90">329,902 → 340,040 ms</td></tr>
+          </tbody>
+        </table>
+        <p>Em um teste anterior da versão 1.1.0, o tempo se esgotou em 65/35. A causa é desconhecida. As 90 sequências do divisor na versão 1.2 chegaram a 70/30.</p>
+
+        <h3>Prévia durante o movimento</h3>
+        <p>Em outro teste, mantivemos o atalho “Metade direita” pressionado durante um movimento lento para a esquerda. Foram 30 testes por compilação Debug da 1.2, antes e depois da mudança na animação. Do pedido do toque até o primeiro destaque registrado pelo servidor de janelas, a mediana caiu de 378,812 para 230,891 ms e o percentil 90 de 392,038 para 238,993 ms. Os tempos incluem a espera de 200 ms da prévia.</p>
       </section>
     </div>
   </main>

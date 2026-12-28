@@ -123,6 +123,29 @@
             <tr><th scope="row"><span>Tras 21 horas y 48 minutos de uso diario (versión 1.0.0 (2))</span></th><td>20 MB</td></tr>
           </tbody>
         </table>
+
+        <h3 id="shortcuts-1-2">Atajos seguidos en Piccolo 1.2</h3>
+        <p>Con la animación media (por omisión) o rápida, las ventanas tardaron menos en asentarse tras varias pulsaciones, aunque no siempre empezaron a moverse antes. Con una sola pulsación hubo poca diferencia. Sin animación, las secuencias tardaron algo más.</p>
+        <p>Cada par muestra primero Piccolo 1.1.0 y después la versión 1.2 en desarrollo. Ambas compilaciones Debug se probaron en el mismo MacBook Pro (M1 Pro), con dos pantallas a 2× y 2560×1410 pt útiles en la principal. Simulamos cada secuencia 30 veces por versión y velocidad, con una duración prevista de 40 ms por pulsación y 80 ms entre inicios. La previsualización estaba activa, la repetición desactivada y el margen a cero.</p>
+        <p>El tiempo va desde la primera solicitud de pulsación hasta el inicio de los 30 ms en los que el servidor de ventanas registra una posición y un tamaño estables, a 1 pt o menos del objetivo. Las pulsaciones individuales alternaron entre la mitad izquierda y la derecha. Cuatro pulsaciones desplazaron el divisor de 50/50 a 70/30.</p>
+        <table class="figures stack">
+          <thead><tr><th scope="col">Animación de ventanas</th><th scope="col">Mediana</th><th scope="col">Percentil 90</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span>Media</span><small>Mitades × 1</small></th><td data-label="Mediana">307,576 → 305,697 ms</td><td data-label="Percentil 90">313,294 → 311,874 ms</td></tr>
+            <tr><th scope="row"><span>Media</span><small>Mitad izquierda × 3</small></th><td data-label="Mediana">832,778 → 466,294 ms</td><td data-label="Percentil 90">838,287 → 486,117 ms</td></tr>
+            <tr><th scope="row"><span>Media</span><small>Mover divisor hacia la derecha × 4</small></th><td data-label="Mediana">1085,839 → 573,411 ms</td><td data-label="Percentil 90">1093,507 → 591,243 ms</td></tr>
+            <tr><th scope="row"><span>Rápida</span><small>Mitades × 1</small></th><td data-label="Mediana">208,831 → 207,366 ms</td><td data-label="Percentil 90">211,792 → 213,109 ms</td></tr>
+            <tr><th scope="row"><span>Rápida</span><small>Mitad izquierda × 3</small></th><td data-label="Mediana">536,639 → 390,359 ms</td><td data-label="Percentil 90">543,638 → 401,252 ms</td></tr>
+            <tr><th scope="row"><span>Rápida</span><small>Mover divisor hacia la derecha × 4</small></th><td data-label="Mediana">705,392 → 487,316 ms</td><td data-label="Percentil 90">720,673 → 503,334 ms</td></tr>
+            <tr><th scope="row"><span>Desactivada</span><small>Mitades × 1</small></th><td data-label="Mediana">59,147 → 58,832 ms</td><td data-label="Percentil 90">62,155 → 62,563 ms</td></tr>
+            <tr><th scope="row"><span>Desactivada</span><small>Mitad izquierda × 3</small></th><td data-label="Mediana">227,108 → 230,031 ms</td><td data-label="Percentil 90">231,257 → 235,516 ms</td></tr>
+            <tr><th scope="row"><span>Desactivada</span><small>Mover divisor hacia la derecha × 4</small></th><td data-label="Mediana">323,751 → 334,987 ms</td><td data-label="Percentil 90">329,902 → 340,040 ms</td></tr>
+          </tbody>
+        </table>
+        <p>En una prueba anterior de la 1.1.0 se agotó el tiempo en 65/35. Se desconoce el motivo. Las 90 secuencias del divisor en la 1.2 alcanzaron 70/30.</p>
+
+        <h3>Previsualización en movimiento</h3>
+        <p>En otra prueba mantuvimos pulsado «Mitad derecha» durante un desplazamiento lento a la izquierda. Hicimos 30 pruebas por compilación Debug de la 1.2, antes y después del cambio de animación. Desde la solicitud de pulsación hasta el primer resaltado registrado por el servidor de ventanas, la mediana bajó de 378,812 a 230,891 ms y el percentil 90 de 392,038 a 238,993 ms. Ambos incluyen los 200 ms de espera de la previsualización.</p>
       </section>
     </div>
   </main>

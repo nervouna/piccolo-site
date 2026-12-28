@@ -123,6 +123,29 @@
             <tr><th scope="row"><span>일상적으로 21시간 48분 사용한 뒤(버전 1.0.0 (2))</span></th><td>20 MB</td></tr>
           </tbody>
         </table>
+
+        <h3 id="shortcuts-1-2">Piccolo 1.2에서 단축키를 연달아 누를 때</h3>
+        <p>애니메이션을 ‘중간’(기본값)이나 ‘빠르게’로 설정하면 연달아 누른 뒤 윈도우가 더 빨리 자리를 잡았습니다. 움직이기 시작하는 시점이 항상 빨라진 것은 아닙니다. 한 번 누르면 차이가 거의 없었고, 애니메이션을 끄고 연달아 누르면 조금 더 오래 걸렸습니다.</p>
+        <p>각 칸은 Piccolo 1.1.0과 1.2 개발 버전의 결과를 순서대로 보여 줍니다. 같은 MacBook Pro(M1 Pro)에 배율이 2×인 디스플레이 두 대를 연결하고 두 Debug 빌드를 테스트했습니다. 주 디스플레이의 사용 가능 영역은 2560×1410pt였습니다. 빌드와 속도별로 각 동작을 30회씩 시뮬레이션했습니다. 키를 누르는 시간은 40ms, 누르기 시작하는 간격은 80ms를 목표로 했습니다. 미리보기는 켜고 연속 이동은 껐으며 윈도우 간격은 0으로 설정했습니다.</p>
+        <p>처음 키 입력을 요청한 시점부터 윈도우 서버가 보고한 위치와 크기가 목표에서 1pt 이내로 들어와 30ms 동안 유지되기 시작한 시점까지 측정했습니다. 한 번 누르는 테스트에서는 왼쪽과 오른쪽 절반을 번갈아 선택했습니다. 구분선은 네 번 연달아 눌러 50/50에서 70/30으로 옮겼습니다.</p>
+        <table class="figures stack">
+          <thead><tr><th scope="col">윈도우 애니메이션</th><th scope="col">중앙값</th><th scope="col">90번째 백분위수</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span>중간</span><small>절반 × 1</small></th><td data-label="중앙값">307.576 → 305.697 ms</td><td data-label="90번째 백분위수">313.294 → 311.874 ms</td></tr>
+            <tr><th scope="row"><span>중간</span><small>왼쪽 절반 × 3</small></th><td data-label="중앙값">832.778 → 466.294 ms</td><td data-label="90번째 백분위수">838.287 → 486.117 ms</td></tr>
+            <tr><th scope="row"><span>중간</span><small>구분선을 오른쪽으로 이동 × 4</small></th><td data-label="중앙값">1085.839 → 573.411 ms</td><td data-label="90번째 백분위수">1093.507 → 591.243 ms</td></tr>
+            <tr><th scope="row"><span>빠르게</span><small>절반 × 1</small></th><td data-label="중앙값">208.831 → 207.366 ms</td><td data-label="90번째 백분위수">211.792 → 213.109 ms</td></tr>
+            <tr><th scope="row"><span>빠르게</span><small>왼쪽 절반 × 3</small></th><td data-label="중앙값">536.639 → 390.359 ms</td><td data-label="90번째 백분위수">543.638 → 401.252 ms</td></tr>
+            <tr><th scope="row"><span>빠르게</span><small>구분선을 오른쪽으로 이동 × 4</small></th><td data-label="중앙값">705.392 → 487.316 ms</td><td data-label="90번째 백분위수">720.673 → 503.334 ms</td></tr>
+            <tr><th scope="row"><span>끔</span><small>절반 × 1</small></th><td data-label="중앙값">59.147 → 58.832 ms</td><td data-label="90번째 백분위수">62.155 → 62.563 ms</td></tr>
+            <tr><th scope="row"><span>끔</span><small>왼쪽 절반 × 3</small></th><td data-label="중앙값">227.108 → 230.031 ms</td><td data-label="90번째 백분위수">231.257 → 235.516 ms</td></tr>
+            <tr><th scope="row"><span>끔</span><small>구분선을 오른쪽으로 이동 × 4</small></th><td data-label="중앙값">323.751 → 334.987 ms</td><td data-label="90번째 백분위수">329.902 → 340.040 ms</td></tr>
+          </tbody>
+        </table>
+        <p>이전 1.1.0 테스트에서 한 번은 65/35에서 시간이 초과됐습니다. 원인은 밝혀지지 않았습니다. 1.2에서는 구분선 테스트 90회 모두 70/30에 도달했습니다.</p>
+
+        <h3>이동 중 미리보기</h3>
+        <p>별도 테스트에서는 애니메이션을 ‘느리게’로 설정하고 왼쪽으로 이동하는 동안 ‘오른쪽 절반’을 길게 눌렀습니다. 애니메이션 변경 전후의 1.2 Debug 빌드에서 각각 30회 측정했습니다. 길게 누르기를 요청한 시점부터 윈도우 서버가 처음 강조 표시를 보고할 때까지 걸린 시간의 중앙값은 378.812ms에서 230.891ms로, 90번째 백분위수는 392.038ms에서 238.993ms로 줄었습니다. 두 수치 모두 미리보기 대기 시간 200ms를 포함합니다.</p>
       </section>
     </div>
   </main>

@@ -123,6 +123,29 @@
             <tr><th scope="row"><span>Après 21 heures 48 minutes d’usage quotidien (version 1.0.0 (2))</span></th><td>20 Mo</td></tr>
           </tbody>
         </table>
+
+        <h3 id="shortcuts-1-2">Raccourcis répétés dans Piccolo 1.2</h3>
+        <p>Avec l’animation moyenne (par défaut) ou rapide, les fenêtres se stabilisaient plus tôt après plusieurs pressions, sans forcément démarrer plus tôt. Une seule pression donnait des durées similaires. Sans animation, les séries prenaient légèrement plus de temps.</p>
+        <p>Chaque paire compare Piccolo 1.1.0 à la version 1.2 en développement. Les deux compilations Debug ont tourné sur le même MacBook Pro (M1 Pro), avec deux moniteurs à 2× et une surface utile de 2560×1410 pt sur le principal. Chaque séquence a été simulée 30 fois par version et par vitesse, en visant une pression de 40 ms toutes les 80 ms. Aperçu activé, répétition désactivée et marge nulle.</p>
+        <p>Le chronomètre part à la première demande de pression et s’arrête au début des 30 ms pendant lesquelles le serveur de fenêtres indique une position et une taille stables à 1 pt près de la cible. Les pressions simples alternaient entre les moitiés gauche et droite. Quatre pressions faisaient passer la répartition de 50/50 à 70/30.</p>
+        <table class="figures stack">
+          <thead><tr><th scope="col">Animation des fenêtres</th><th scope="col">Médiane</th><th scope="col">90e centile</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span>Moyenne</span><small>Moitiés × 1</small></th><td data-label="Médiane">307,576 → 305,697 ms</td><td data-label="90e centile">313,294 → 311,874 ms</td></tr>
+            <tr><th scope="row"><span>Moyenne</span><small>Moitié gauche × 3</small></th><td data-label="Médiane">832,778 → 466,294 ms</td><td data-label="90e centile">838,287 → 486,117 ms</td></tr>
+            <tr><th scope="row"><span>Moyenne</span><small>Déplacer le séparateur vers la droite × 4</small></th><td data-label="Médiane">1085,839 → 573,411 ms</td><td data-label="90e centile">1093,507 → 591,243 ms</td></tr>
+            <tr><th scope="row"><span>Rapide</span><small>Moitiés × 1</small></th><td data-label="Médiane">208,831 → 207,366 ms</td><td data-label="90e centile">211,792 → 213,109 ms</td></tr>
+            <tr><th scope="row"><span>Rapide</span><small>Moitié gauche × 3</small></th><td data-label="Médiane">536,639 → 390,359 ms</td><td data-label="90e centile">543,638 → 401,252 ms</td></tr>
+            <tr><th scope="row"><span>Rapide</span><small>Déplacer le séparateur vers la droite × 4</small></th><td data-label="Médiane">705,392 → 487,316 ms</td><td data-label="90e centile">720,673 → 503,334 ms</td></tr>
+            <tr><th scope="row"><span>Désactivée</span><small>Moitiés × 1</small></th><td data-label="Médiane">59,147 → 58,832 ms</td><td data-label="90e centile">62,155 → 62,563 ms</td></tr>
+            <tr><th scope="row"><span>Désactivée</span><small>Moitié gauche × 3</small></th><td data-label="Médiane">227,108 → 230,031 ms</td><td data-label="90e centile">231,257 → 235,516 ms</td></tr>
+            <tr><th scope="row"><span>Désactivée</span><small>Déplacer le séparateur vers la droite × 4</small></th><td data-label="Médiane">323,751 → 334,987 ms</td><td data-label="90e centile">329,902 → 340,040 ms</td></tr>
+          </tbody>
+        </table>
+        <p>Lors d’un essai antérieur de la version 1.1.0, le délai a expiré à 65/35 sans cause connue. Les 90 séquences de la version 1.2 ont toutes atteint 70/30.</p>
+
+        <h3>Aperçu pendant le déplacement</h3>
+        <p>Dans un test distinct, nous avons maintenu le raccourci « Moitié droite » pendant un déplacement lent vers la gauche. Chaque compilation Debug de la 1.2, avant et après la modification de l’animation, a fait l’objet de 30 essais. De la demande d’appui à la première surbrillance signalée par le serveur de fenêtres, la médiane est passée de 378,812 à 230,891 ms et le 90e centile de 392,038 à 238,993 ms. Ces durées incluent les 200 ms d’attente de l’aperçu.</p>
       </section>
     </div>
   </main>
